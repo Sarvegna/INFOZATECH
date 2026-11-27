@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Environment variables and secrets
+.env
+*.env
+secrets.txt
+api_keys.txt
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# pytest
+.pytest_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Task 2: File integrity baselines (contain real paths — don't commit)
+# Keep the example baseline, but ignore baselines created from real folders
+**/integrity_baseline.json
+
+# Task 4: Encrypted test files
+*.enc
+
+# Task 5: Trained model (included if under 50 MB; documented in train.py for regeneration)
+# phishing_model.joblib   ← uncomment to exclude if too large
+# phishing_scaler.joblib  ← uncomment to exclude if too large
+
+# Large datasets (download separately)
+*.csv.gz
+large_dataset.csv
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Jupyter notebooks (not part of this project)
+.ipynb_checkpoints/
+*.ipynb
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Private study notes (kept locally, not published)
+LEARNING_NOTES.md
