@@ -1,6 +1,6 @@
 # Task 1: Password Strength Checker
 
-> **Cybersecurity Internship Project 1 of 5**
+> **Cybersecurity Internship  Project **
 
 ---
 
