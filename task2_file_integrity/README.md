@@ -1,6 +1,6 @@
 # Task 2: File Integrity Checker
 
-> **Cybersecurity Internship Project 2 of 5**
+> **Cybersecurity Internship Project 2**
 
 ---
 
